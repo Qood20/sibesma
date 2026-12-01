@@ -35,4 +35,8 @@ return [
         ],
     ],
 
+    'sibesma' => [
+        'audio_player' => env('SIBESMA_AUDIO_PLAYER'),
+    ],
+
 ];
